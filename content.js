@@ -747,6 +747,25 @@
     insertPanel(buildPanel(currentState.sellerInfo, currentState.priceTrend, currentState.deliveryRisk, currentState.locale), anchor);
   }
 
-  tick();
-  setInterval(tick, POLL_INTERVAL_MS);
+  // Only bootstrap in a real browser. Under Node (the test runner) the file is
+  // required just to reach the pure functions exported below, and the browser
+  // globals the loop touches don't exist.
+  if (typeof document !== "undefined" && typeof location !== "undefined") {
+    tick();
+    setInterval(tick, POLL_INTERVAL_MS);
+  }
+
+  if (typeof module !== "undefined" && module.exports) {
+    module.exports = {
+      t,
+      median,
+      findLowestPoint,
+      findRecentLow,
+      analyzePriceTrend,
+      getDeliveryRisk,
+      severityOfReason,
+      getDeliverySeverity,
+      getSeverity,
+    };
+  }
 })();
