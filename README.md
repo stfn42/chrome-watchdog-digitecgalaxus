@@ -9,7 +9,11 @@ estimate looks shaky.
 
 ![Marketplace Watchdog on a Galaxus product page](screenshot.png)
 
-## Install from source
+## Install
+
+It has been submitted to the Chrome Web Store and will be installable from there
+directly once it has passed review (link to follow). Until then, or if you
+prefer, install from source:
 
 1. Download or clone this repository.
 2. Open `chrome://extensions` and turn on Developer mode.
