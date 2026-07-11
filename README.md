@@ -1,5 +1,7 @@
 # Marketplace Watchdog for Digitec/Galaxus
 
+![build](https://github.com/stfn42/chrome-watchdog-digitecgalaxus/actions/workflows/build.yml/badge.svg)
+
 A small Chrome extension that adds a panel to product pages on digitec.ch and
 galaxus.ch. It tells you who is actually selling the item, how the current price
 compares to the shop's own recorded price history, and whether the delivery
@@ -57,13 +59,6 @@ fall back to English until translations are added.
 Issues and pull requests are welcome. All the logic lives in `content.js`;
 `manifest.json` and `icons/` are the rest. To try a change, edit the files and
 reload the extension from `chrome://extensions`.
-
-## Packaging for the Chrome Web Store
-
-`./build.sh` writes `dist/marketplace-watchdog-digitecgalaxus.zip` containing
-only the runtime files (`manifest.json`, `content.js`, `icons/`), which is what
-you upload in the developer dashboard. The store listing also needs a screenshot
-sized 1280x800 or 640x400.
 
 ## Disclaimer
 
