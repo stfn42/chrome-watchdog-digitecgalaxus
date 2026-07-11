@@ -1,0 +1,21 @@
+{
+  "manifest_version": 3,
+  "name": "Marketplace Watchdog for Digitec/Galaxus",
+  "version": "0.1.0",
+  "description": "Flags third-party sellers, price hikes, and uncertain delivery on Digitec & Galaxus, using the shop's own price-history data.",
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "https://www.digitec.ch/*/product/*",
+        "https://www.galaxus.ch/*/product/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_idle"
+    }
+  ]
+}
