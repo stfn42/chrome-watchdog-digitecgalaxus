@@ -1,0 +1,24 @@
+{
+  "name": "chrome-watchdog-digitecgalaxus",
+  "version": "1.0.0",
+  "description": "![build](https://github.com/stfn42/chrome-watchdog-digitecgalaxus/actions/workflows/build.yml/badge.svg)",
+  "main": "content.js",
+  "directories": {
+    "test": "test"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stfn42/chrome-watchdog-digitecgalaxus.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/stfn42/chrome-watchdog-digitecgalaxus/issues"
+  },
+  "homepage": "https://github.com/stfn42/chrome-watchdog-digitecgalaxus#readme"
+}

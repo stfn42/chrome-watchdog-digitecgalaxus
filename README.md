@@ -51,8 +51,16 @@ Yes. The sites are single-page apps, so the panel updates when you switch
 products or offers.
 
 **Which languages does it support?**
-English for now. The other Digitec/Galaxus languages (German, French, Italian)
-fall back to English until translations are added.
+The four that the Swiss sites (digitec.ch, galaxus.ch) use. The panel follows
+the language the page is shown in, not your browser's language, and falls back
+to English for anything else.
+
+| Language | Translation |
+| --- | --- |
+| 🇬🇧 English | Human-reviewed |
+| 🇩🇪 German | Human-reviewed |
+| 🇫🇷 French | AI-translated, not yet checked by a native speaker |
+| 🇮🇹 Italian | AI-translated, not yet checked by a native speaker |
 
 ## Contributing
 
