@@ -11,9 +11,10 @@ estimate looks shaky.
 
 ## Install
 
-It has been submitted to the Chrome Web Store and will be installable from there
-directly once it has passed review (link to follow). Until then, or if you
-prefer, install from source:
+Install from the
+[Chrome Web Store](https://chromewebstore.google.com/detail/fddbdljngpemobjllobmjggcdjjogccc).
+
+Or load it from source:
 
 1. Download or clone this repository.
 2. Open `chrome://extensions` and turn on Developer mode.
