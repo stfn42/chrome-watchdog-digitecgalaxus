@@ -3,7 +3,7 @@
 
   // Persisted-query hash for the site's own "Price trend" chart; a redeploy can
   // rotate it, in which case the fetch fails and we fall back to seller info only.
-  const PRICE_CHART_OPERATION_PATH = "/graphql/o/4a63fabd41e3480fbb6aafad7aab9195/priceChartQuery";
+  const PRICE_CHART_OPERATION_PATH = "/graphql/o/f845dae8b41b0d9cb3b9654dd331f428/priceChartQuery";
   const HISTORY_WINDOW_MS = 90 * 24 * 60 * 60 * 1000;
   const RECENT_LOW_WINDOW_DAYS = 30;
   const HIKE_THRESHOLD_PERCENT = 20;
