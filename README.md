@@ -73,6 +73,18 @@ Issues and pull requests are welcome. All the logic lives in `content.js`;
 `manifest.json` and `icons/` are the rest. To try a change, edit the files and
 reload the extension from `chrome://extensions`.
 
+## Releasing
+
+Bump `version` in `manifest.json`, then push a matching tag:
+
+```sh
+git tag v0.1.1 && git push origin v0.1.1
+```
+
+CI runs the tests, attaches the ZIP to a GitHub release, and uploads it to the
+Chrome Web Store, where it is submitted for review. It goes live once Google
+approves it.
+
 ## Disclaimer
 
 Best effort, no guarantees that this won't break. It relies on undocumented
